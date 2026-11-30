@@ -1,0 +1,10 @@
+ScrapSaathi | Round 2
+
+1. Open a terminal in this directory.
+2. Run docker compose up.
+3. Open http://127.0.0.1:4180 and choose Speak.
+4. Try the Sharma Traders truck in README.md.
+
+The first build downloads the English and Hindi voice models. No API key is needed.
+Private yard, backup and developer instructions are in README.md.
+The original visual reference is under prototype/.

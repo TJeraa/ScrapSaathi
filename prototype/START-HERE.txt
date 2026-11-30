@@ -1,0 +1,23 @@
+ScrapSaathi • laptop edition
+
+1. Extract the entire ZIP into a folder you can edit.
+2. Double-click index.html. Keep app.js and styles.css beside it.
+3. On Your yard, choose “Try this by voice” to see the current supplier balance.
+   Choose “Start a purchase example” to replay the full deal. This replaces the
+   Sharma demo in this browser. Other sample suppliers illustrate the worklist.
+4. Read UI-HANDOFF.md for the screens, rules, voice flow and implementation map.
+
+To develop locally
+Open the extracted folder in your editor. If Python 3 is installed, open a
+terminal in that folder and run one of these commands.
+
+macOS / Linux     python3 -m http.server 8000 --bind 127.0.0.1
+Windows           py -3 -m http.server 8000 --bind 127.0.0.1
+
+Visit http://127.0.0.1:8000/ and refresh after editing. Ctrl+C stops the server.
+The localhost option gives browser storage a consistent origin. A file opened
+directly can have different storage behavior depending on browser settings.
+Use the same browser and address when returning to a demo.
+
+The source runs without npm, an API key, a build step or a cloud account.
+The laptop edition uses installed fonts so it works offline.

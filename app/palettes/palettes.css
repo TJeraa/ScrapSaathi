@@ -1,0 +1,18 @@
+.palette-board{min-height:100vh;background:#f4f4f0;color:#3d4741;padding:clamp(22px,4vw,58px);font-family:var(--font-body)}
+.palette-board>h1{margin:0 0 8px;font-weight:650;font-size:clamp(32px,3.5vw,49px);letter-spacing:-.045em}
+.board-intro{color:#57605a;max-width:70ch;font-size:17px;line-height:1.5}
+.palette-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,30px);max-width:1430px;margin:30px auto 0}
+.palette-column header{min-height:88px}.palette-column header h2{font-size:23px;margin:0 0 5px}
+.palette-column header p{color:#58615b;font-size:15px;line-height:1.5;max-width:38ch}
+.yard-preview{background:var(--preview-canvas);border:1px solid var(--preview-line);border-radius:20px;color:var(--preview-ink);padding:clamp(16px,1.7vw,27px);box-shadow:0 6px 16px #34413a09}
+.preview-brand{color:var(--preview-action);display:flex;align-items:center;gap:7px;font-weight:700;padding-bottom:14px;border-bottom:1px solid var(--preview-line)}
+.yard-preview h3{font-size:32px;letter-spacing:-.035em;margin:18px 0 12px}.yard-preview h4{font-size:19px;font-weight:650;margin:0}
+.preview-deal{border-radius:14px;background:var(--preview-panel);padding:20px}
+.preview-deal span,.preview-deal p,.preview-state p{color:var(--preview-muted);font-size:15px;line-height:1.45}
+.preview-deal h4{font-size:15px;margin:18px 0 3px;font-weight:500}
+.preview-deal strong{display:block;font-size:clamp(29px,3vw,41px);line-height:1.1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.preview-deal p{margin:9px 0 0}
+.preview-conversation{padding:20px 0 15px}.preview-state{min-height:71px;animation:preview-arrive .25s cubic-bezier(.16,1,.3,1)}.preview-state p{margin:3px 0 9px}
+.preview-button{width:100%;min-height:49px;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--preview-action);color:#fff;border:0;border-radius:10px;font-weight:650;transition:transform .14s ease}.preview-button:active{transform:scale(.985)}.preview-button svg{width:19px;height:19px}.preview-math{border-top:1px solid var(--preview-line)}.preview-math summary{display:flex;gap:10px;justify-content:space-between;align-items:center;min-height:45px;font-size:14px;font-weight:650;color:var(--preview-action);cursor:pointer}.preview-math[open] summary svg{transform:rotate(90deg)}.preview-math p{display:flex;justify-content:space-between;font-size:14px;color:var(--preview-muted)}
+@keyframes preview-arrive{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:840px){.palette-grid{grid-template-columns:1fr;max-width:490px;margin:24px 0;gap:30px}.palette-column header{min-height:0}.palette-column header p{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){.preview-state,.preview-button{animation:none;transition:none}.preview-button:active{transform:none}}

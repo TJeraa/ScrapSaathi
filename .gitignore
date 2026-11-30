@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+out/
+*.tsbuildinfo
+data/
+.env
+.env.*
+!.env.example
+.work/
+submission/ScrapSaathi-source.zip
+*.log

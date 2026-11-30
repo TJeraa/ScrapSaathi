@@ -1,0 +1,32 @@
+services:
+  yard:
+    build: .
+    init: true
+    environment:
+      YARD_SPEECH_URL: http://speech:8080
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-haiku-4-5}
+    depends_on:
+      speech:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${YARD_DEMO_PORT:-4180}:4173"
+    volumes:
+      - demo-ledger:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4173/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+  speech:
+    build: ./speech
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/healthz',timeout=2)"]
+      start_period: 10s
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  demo-ledger:

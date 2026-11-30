@@ -1,0 +1,10 @@
+*
+!package.json
+!package-lock.json
+!next.config.mjs
+!next-env.d.ts
+!tsconfig.json
+!app/**
+!src/**
+!server/**
+!public/**

@@ -1,0 +1,38 @@
+{
+  "name": "scrapsaathi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "video:narrate": "node --env-file-if-exists=.env scripts/narrate.mjs",
+    "dev": "npm run build && node --experimental-strip-types server/server.ts",
+    "client": "next dev --hostname 127.0.0.1 --port 5173",
+    "build": "next build --webpack",
+    "start": "node --experimental-strip-types server/server.ts",
+    "start:private": "node server/server.ts --private",
+    "backup": "node server/backup.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "reset": "node --experimental-strip-types server/reset.ts",
+    "test:mobile": "node tests/mobile.mjs",
+    "test:voice": "node tests/voice.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.0",
+    "@fontsource-variable/noto-sans-gurmukhi": "^5.3.0",
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@mantine/core": "^9.8.3",
+    "@mantine/hooks": "^9.8.3",
+    "@tabler/icons-react": "^3.53.0",
+    "next": "^16.4.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright-core": "^1.65.1",
+    "prettier": "^3.10.1",
+    "typescript": "^5.7.0"
+  }
+}
